@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\MicroserviceDemo\ECommerceSystem\UserService.Domain\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\user\Desktop\MicroserviceDemo\ECommerceSystem\UserService.Infrastructure\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\user\Desktop\MicroserviceDemo\ECommerceSystem\UserService.Domain\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\user\Desktop\MicroserviceDemo\ECommerceSystem\UserService.Infrastructure\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\user\Desktop\MicroserviceDemo\ECommerceSystem\UserService.Domain\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\user\Desktop\MicroserviceDemo\ECommerceSystem\UserService.Infrastructure\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\user\Desktop\MicroserviceDemo\ECommerceSystem\UserService.Domain\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\user\Desktop\MicroserviceDemo\ECommerceSystem\UserService.Infrastructure\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\user\Desktop\MicroserviceDemo\ECommerceSystem\UserService.Domain\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\user\Desktop\MicroserviceDemo\ECommerceSystem\UserService.Infrastructure\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\user\Desktop\MicroserviceDemo\ECommerceSystem\UserService.Domain\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\user\Desktop\MicroserviceDemo\ECommerceSystem\UserService.Infrastructure\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\user\Desktop\MicroserviceDemo\ECommerceSystem\UserService.Domain\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\user\Desktop\MicroserviceDemo\ECommerceSystem\UserService.Infrastructure\obj\Debug\net8.0\staticwebassets.build.json

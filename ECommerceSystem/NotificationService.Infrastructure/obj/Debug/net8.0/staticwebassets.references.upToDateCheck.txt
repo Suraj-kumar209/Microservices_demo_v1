@@ -1,0 +1,8 @@
+C:\Users\user\Desktop\MicroserviceDemo\ECommerceSystem\NotificationService.Domain\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\user\Desktop\MicroserviceDemo\ECommerceSystem\NotificationService.Domain\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\user\Desktop\MicroserviceDemo\ECommerceSystem\NotificationService.Domain\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\user\Desktop\MicroserviceDemo\ECommerceSystem\NotificationService.Domain\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\user\Desktop\MicroserviceDemo\ECommerceSystem\NotificationService.Domain\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\user\Desktop\MicroserviceDemo\ECommerceSystem\NotificationService.Domain\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\user\Desktop\MicroserviceDemo\ECommerceSystem\NotificationService.Domain\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\user\Desktop\MicroserviceDemo\ECommerceSystem\NotificationService.Domain\obj\Debug\net8.0\staticwebassets.build.json

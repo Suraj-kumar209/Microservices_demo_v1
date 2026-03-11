@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\MicroserviceDemo\\ECommerceSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E097FBF9-BBD4-4567-BAA2-876D808B1DBA}|UserService.API\\UserService.API.csproj|c:\\users\\user\\desktop\\microservicedemo\\ecommercesystem\\userservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E097FBF9-BBD4-4567-BAA2-876D808B1DBA}|UserService.API\\UserService.API.csproj|solutionrelative:userservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D75AE75-381E-4F52-BD82-A8C6FA764650}|UserService.Application\\UserService.Application.csproj|c:\\users\\user\\desktop\\microservicedemo\\ecommercesystem\\userservice.application\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D75AE75-381E-4F52-BD82-A8C6FA764650}|UserService.Application\\UserService.Application.csproj|solutionrelative:userservice.application\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E097FBF9-BBD4-4567-BAA2-876D808B1DBA}|UserService.API\\UserService.API.csproj|c:\\users\\user\\desktop\\microservicedemo\\ecommercesystem\\userservice.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E097FBF9-BBD4-4567-BAA2-876D808B1DBA}|UserService.API\\UserService.API.csproj|solutionrelative:userservice.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E53EFD50-67ED-4054-B553-9D98B533EF81}|UserService.Infrastructure\\UserService.Infrastructure.csproj|c:\\users\\user\\desktop\\microservicedemo\\ecommercesystem\\userservice.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E53EFD50-67ED-4054-B553-9D98B533EF81}|UserService.Infrastructure\\UserService.Infrastructure.csproj|solutionrelative:userservice.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E097FBF9-BBD4-4567-BAA2-876D808B1DBA}|UserService.API\\UserService.API.csproj|c:\\users\\user\\desktop\\microservicedemo\\ecommercesystem\\userservice.api\\dtos\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E097FBF9-BBD4-4567-BAA2-876D808B1DBA}|UserService.API\\UserService.API.csproj|solutionrelative:userservice.api\\dtos\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\MicroserviceDemo\\ECommerceSystem\\UserService.Application\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "UserService.Application\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\MicroserviceDemo\\ECommerceSystem\\UserService.Application\\Services\\UserService.cs",
+              "RelativeToolTip": "UserService.Application\\Services\\UserService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T05:13:40.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\MicroserviceDemo\\ECommerceSystem\\UserService.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "UserService.Infrastructure\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\MicroserviceDemo\\ECommerceSystem\\UserService.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "UserService.Infrastructure\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAGMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T05:14:06.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\MicroserviceDemo\\ECommerceSystem\\UserService.API\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "UserService.API\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\MicroserviceDemo\\ECommerceSystem\\UserService.API\\Controllers\\UserController.cs",
+              "RelativeToolTip": "UserService.API\\Controllers\\UserController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAiwJgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T04:44:31.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\MicroserviceDemo\\ECommerceSystem\\UserService.API\\Program.cs",
+              "RelativeDocumentMoniker": "UserService.API\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\MicroserviceDemo\\ECommerceSystem\\UserService.API\\Program.cs",
+              "RelativeToolTip": "UserService.API\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T04:44:28.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\MicroserviceDemo\\ECommerceSystem\\UserService.API\\DTOs\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "UserService.API\\DTOs\\ApiResponse.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\MicroserviceDemo\\ECommerceSystem\\UserService.API\\DTOs\\ApiResponse.cs",
+              "RelativeToolTip": "UserService.API\\DTOs\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T05:12:05.174Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
